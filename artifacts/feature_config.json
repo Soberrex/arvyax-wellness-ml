@@ -1,0 +1,105 @@
+{
+  "NUMERIC_FEATURES": [
+    "duration_min",
+    "sleep_hours",
+    "energy_level",
+    "stress_level",
+    "text_word_count",
+    "text_positive_count",
+    "text_negative_count",
+    "text_sentiment_ratio"
+  ],
+  "BINARY_FEATURES": [
+    "text_is_blank",
+    "text_has_positive",
+    "text_has_negative",
+    "text_has_uncertainty",
+    "text_is_very_short"
+  ],
+  "ORDINAL_FEATURES": [
+    "time_of_day"
+  ],
+  "ONEHOT_FEATURES": [
+    "ambience_type",
+    "previous_day_mood",
+    "face_emotion_hint",
+    "reflection_quality"
+  ],
+  "TIME_CATEGORIES": [
+    [
+      "early_morning",
+      "morning",
+      "afternoon",
+      "evening",
+      "night",
+      "unknown"
+    ]
+  ],
+  "n_classes": 6,
+  "class_names": [
+    "calm",
+    "focused",
+    "mixed",
+    "neutral",
+    "overwhelmed",
+    "restless"
+  ],
+  "meta_dim": 35,
+  "train_size": 1020,
+  "val_size": 180,
+  "test_size": 120,
+  "POSITIVE_WORDS": [
+    "concentrate",
+    "grounded",
+    "peaceful",
+    "able",
+    "calm",
+    "prioritize",
+    "better",
+    "organized",
+    "ease",
+    "focused",
+    "clear",
+    "relaxed",
+    "okay",
+    "quiet",
+    "plan",
+    "lighter",
+    "settled",
+    "ready"
+  ],
+  "NEGATIVE_WORDS": [
+    "piled",
+    "restless",
+    "drained",
+    "behind",
+    "anxious",
+    "itchy",
+    "heavy",
+    "jumpy",
+    "distracted",
+    "overwhelmed",
+    "flooded",
+    "tense",
+    "tired",
+    "racing",
+    "wandered",
+    "busy",
+    "off",
+    "stuck",
+    "crowded"
+  ],
+  "UNCERTAINTY_WORDS": [
+    "maybe",
+    "not sure",
+    "half",
+    "unclear",
+    "unsure",
+    "can't tell",
+    "couldn't",
+    "split",
+    "idk",
+    "still",
+    "conflicted"
+  ]
+}
